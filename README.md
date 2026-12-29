@@ -1,6 +1,3 @@
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 <!-- TEKNOFEST-README-HEADER: v1 -->
 <a id="ust"></a>
 
